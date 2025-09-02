@@ -1,0 +1,69 @@
+﻿body {
+    margin: 0;
+}
+
+.productDetails {
+    display: inline-flex;
+    margin-top: 50px;
+    margin-left: 370px;
+    border: dashed 5px #f6a8b6;
+    border-radius: 8px;
+    padding: 10px;
+    width: 750px;
+}
+
+.bookImgDiv {
+    width: 350px;
+    padding: 10px;
+    text-align: center;
+}
+
+.bookInforDiv {
+    width: 400px;
+    padding: 10px;
+    text-align: center;
+}
+
+.productImage {
+    margin-top: 20px;
+    width: contain;
+    height: 90%;
+}
+
+h2 {
+    color: #49917c
+}
+
+p {
+    color: #25231f;
+}
+
+.btnCart {
+    background-image: url("/Images/shopping-cart_2331970.png");
+    background-size: 20px; /* or contain, or specific dimensions */
+    background-position: center; /* positions the image */
+    background-repeat: no-repeat; /* prevents the image from repeating */
+    width: 30px;
+    height: 30px;
+    border-radius: 20px;
+    border-style: none;
+    margin-bottom: 10px;
+}
+
+    .btnCart.out-of-stock {
+        opacity: 0.5; /* Makes the button look disabled */
+        cursor: not-allowed; /* Change cursor to indicate it can't be clicked */
+    }
+
+
+.btnWishlist {
+    background-image: url("/Images/heart_2437924.png");
+    background-size: 20px; /* or contain, or specific dimensions */
+    background-position: center; /* positions the image */
+    background-repeat: no-repeat; /* prevents the image from repeating */
+    width: 30px;
+    height: 30px;
+    border-radius: 20px;
+    border-style: none;
+    margin-bottom: 10px;
+}

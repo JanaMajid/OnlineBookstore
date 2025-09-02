@@ -1,0 +1,20 @@
+﻿body {
+    margin:0;
+}
+
+.parentDiv {
+    display: flex;
+    flex-direction: column; /* Stack elements vertically */
+    justify-content: center; /* Horizontal centering */
+    align-items: center; /* Vertical centering */
+}
+
+h4 {
+    color: #49917c;
+    font-weight:bold;
+}
+
+.gvOrderHistory {
+    text-align: center;
+    border: solid 3px #49917c;
+}

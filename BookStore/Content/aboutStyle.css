@@ -1,0 +1,50 @@
+﻿body {
+    margin: 0;
+}
+
+.containerDiv {
+    position: relative;
+    border:solid 2px red;
+    top: 10px;
+    left: 350px;
+    display: block;
+    width:800px;
+}
+
+.Div1 {
+    width: 800px;
+    height: 300px;
+    text-align: center;
+    align-items:center;
+}
+
+.Div2 {
+    width: 800px;
+    height: 400px;
+    text-align:center;
+}
+
+p {
+    text-align: center;
+    font-size: 15px;
+    width: 700px;
+    font-family: "Times New Roman", Times, serif;
+    margin-left: 50px;
+    color: #191f1a;
+}
+
+h1 {
+    font-size: 50px;
+    color: #48927b;
+    font-weight: bold;
+    padding-top: 0;
+    margin: 0;
+    padding-right: 10px;
+    padding-left: 10px;
+    padding-bottom: 0;
+}
+
+.bookStackImg {
+    width: contain;
+    height: 100%;
+}

@@ -1,0 +1,62 @@
+﻿body {
+    margin: 0;
+    background-color: #b5777b;
+}
+
+.parentDiv {
+    display: inline-flex;
+    position: relative;
+    top: 150px;
+    left:370px;
+    border: solid 3px #fcebee;
+    border-radius: 10px;
+}
+
+.div1 {
+    width: 400px;
+    height: 300px;
+    background-color: #fcebee;
+}
+
+.div2 {
+    width: 400px;
+    height: 300px;
+    background-color: #fcebee;
+}
+
+fieldset {
+    width: 300px;
+    border: dashed 4px #74b0a4;
+    border-radius:3px;
+    margin-top: 90px;
+    margin-left: 30px;
+}
+
+.textBox {
+    border-radius: 3px;
+}
+
+.btnLogin {
+    background-color: #74b0a4;
+    border: solid 3px #fcebee;
+    border-radius: 3px;
+    color: #fcebee;
+    margin-top:10px;
+    margin-left:30px;
+}
+
+label {
+    color: #23211c;
+}
+
+.fielsLabel {
+    color: #23211c;
+    font-weight:bold;
+}
+
+
+.flyingBook {
+    width: contain;
+    height: 100%;
+}
+

@@ -1,0 +1,58 @@
+﻿body {
+    margin:0;
+}
+
+/* Center the form and add some padding */
+.change-password-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+}
+
+lable{
+    text-align:left;
+}
+
+/* Style the ChangePassword form */
+.ChangePassword {
+    border: 1px solid #ccc;
+    padding: 20px;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    margin-left:580px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+    /* Customize the input fields */
+    .ChangePassword aspTextBox {
+        width: 100%;
+        padding: 8px;
+        margin-bottom: 10px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+    }
+
+    /* Customize the buttons */
+    .ChangePassword aspButton {
+        background-color: #4CAF50;
+        color: white;
+        padding: 10px 15px;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+        font-size: 14px;
+    }
+
+    .ChangePassword aspButton:hover {
+        background-color: #45a049;
+    }
+
+/* Center the Change and Cancel buttons */
+.change-password-container asp|Button {
+    display: inline-block;
+    margin-right: 10px;
+}
+
+

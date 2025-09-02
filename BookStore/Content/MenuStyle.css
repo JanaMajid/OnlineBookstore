@@ -1,0 +1,91 @@
+﻿body {
+    margin: 0;
+}
+
+.navigation-container {
+    display: flex;
+    background-color: #b5777b;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+
+.menu {
+    display: flex;
+    gap: 20px;
+    margin: 0;
+    padding: 0;
+    align-items: center;
+}
+
+    /* Ensure no list-style on the ul or li elements */
+    .menu ul, .menu li {
+        list-style-type: none; /* Remove bullet points */
+        margin: 0;
+        padding: 0;
+    }
+
+    /* Main menu items */
+    .menu > ul > li {
+        position: relative; /* For dropdown positioning */
+    }
+
+    /* Main menu links */
+    .menu a {
+        color: white; /* Set text color to white */
+        text-decoration: none; /* Remove underline */
+        font-size: 16px;
+        padding-left: 20px;
+        white-space: nowrap;
+    }
+
+    /* Style for sub-menu items */
+    .menu li ul {
+        display: none; /* Hide sub-menu initially */
+        position: absolute;
+        background-color: #f9f9f9;
+        padding: 10px;
+        border: 1px solid #ccc;
+        width: 200px; /* Set width for the dropdown */
+        flex-direction: column; /* Ensure dropdown items are stacked */
+        z-index: 100;
+    }
+
+    /* Show the sub-menu on hover */
+    .menu li:hover ul {
+        display: flex; /* Use flex to display items vertically */
+    }
+
+    /* Style for the sub-menu links */
+    .menu li ul li a {
+        color: #4a917a; /* Sub-menu item color */
+        font-size: 15px;
+        background-color: white;
+        padding: 8px;
+        width: 100%; /* Ensure full width for sub-menu links */
+        text-align: left; /* Align text to the left */
+        display: block; /* Make it block-level to fill width */
+    }
+
+        /* Hover effect for sub-menu links */
+        .menu li ul li a:hover {
+            color: #1a4f3e; /* Change color on hover */
+            text-decoration: underline;
+        }
+
+    /* Hover effect for main menu items */
+    .menu a:hover {
+        text-decoration: underline;
+    }
+
+.loginDisplay {
+    float: right;
+    margin: 0;
+    padding: 0;
+    color: white;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}

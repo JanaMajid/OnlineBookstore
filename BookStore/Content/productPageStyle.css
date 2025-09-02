@@ -1,0 +1,89 @@
+﻿/* Existing CSS */
+body {
+    margin: 0;
+}
+
+.product {
+    border: 1px solid #ddd;
+    padding: 15px;
+    margin: 10px;
+    text-align: center;
+    width: 200px;
+    float: left;
+}
+
+.product-image {
+    width: 100px;
+    height: 150px;
+}
+
+.product h3 {
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+.product p {
+    font-size: 14px;
+}
+
+.product a {
+    display: block;
+    background-color: #739b66;
+    color: white;
+    padding: 10px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.cateHeaderDiv {
+    width: 300px;
+    height: 300px;
+    text-align: center;
+    margin-left: 600px;
+}
+
+h3 {
+    color: #739b66;
+    font-family: 'Times New Roman', Times, serif;
+    margin-top: 0;
+}
+
+.cateHeader {
+    width: contain;
+    height: 80%;
+    margin-bottom: 0;
+}
+
+.product a:hover {
+    background-color: #ecd0bb;
+}
+
+.btnCart {
+    background-image: url("/Images/shopping-cart_2331970.png");
+    background-size: 20px; /* or contain, or specific dimensions */
+    background-position: center; /* positions the image */
+    background-repeat: no-repeat; /* prevents the image from repeating */
+    width: 30px;
+    height: 30px;
+    border-radius: 20px;
+    border-style: none;
+    margin-bottom: 10px;
+}
+
+.btnWishlist {
+    background-image: url("/Images/heart_2437924.png");
+    background-size: 20px; /* or contain, or specific dimensions */
+    background-position: center; /* positions the image */
+    background-repeat: no-repeat; /* prevents the image from repeating */
+    width: 30px;
+    height: 30px;
+    border-radius: 20px;
+    border-style: none;
+    margin-bottom: 10px;
+}
+
+/* Style for Out of Stock buttons */
+.btnCart.out-of-stock {
+    opacity: 0.5; /* Makes the button look disabled */
+    cursor: not-allowed; /* Change cursor to indicate it can't be clicked */
+}

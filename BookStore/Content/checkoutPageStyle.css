@@ -1,0 +1,41 @@
+﻿body {
+    margin:0;
+}
+
+.parentDiv {
+    display: flex;
+    flex-direction: column; /* Stack elements vertically */
+    justify-content: center; /* Horizontal centering */
+    align-items: center; /* Vertical centering */
+}
+
+h3 {
+    color: #49917c;
+    font-size: 20px;
+    text-align: center;
+    font-weight: bold;
+}
+
+fieldset {
+    border: dashed 2px #49917c;
+    width:300px;
+    border-radius:8px;
+    margin:10px;
+}
+
+asp:GridView {
+    width: 100%; /* Make the GridView take full width of the fieldset */
+    margin: 0 auto; /* Center the GridView within the fieldset */
+    text-align: left; /* Align text to the left */
+    margin: 10px;
+    border-color: #49917c;
+}
+
+.btnConfirmOrder {
+    border: solid 5px #49917c;
+    background-color: #49917c;
+    color:white;
+    border-radius:7px;
+    margin:10px;
+    padding:10px;
+}

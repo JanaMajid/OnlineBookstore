@@ -1,0 +1,89 @@
+﻿body {
+    margin: 0;
+}
+
+.containerDiv {
+    position: relative;
+    top: 10px;
+    left: 350px;
+    display: block;
+    width: 800px;
+}
+
+.Div1 {
+    width: 800px;
+    height: 300px;
+    text-align: center;
+    align-items: center;
+}
+
+.Div2 {
+    width: 800px;
+    height: 300px;
+    text-align: center;
+}
+
+p {
+    text-align: center;
+    font-size: 15px;
+    width: 700px;
+    font-family: "Times New Roman", Times, serif;
+    margin-left: 50px;
+    color: #191f1a;
+}
+
+h1 {
+    font-size: 50px;
+    color: #48927b;
+    font-weight: bold;
+    padding-top: 0;
+    margin: 0;
+    padding-right: 10px;
+    padding-left: 10px;
+    padding-bottom: 0;
+}
+
+.bookStackImg {
+    width: contain;
+    height: 100%;
+}
+
+.btnChatbot {
+    background-image: url("/Images/bot_6819678.png");
+    background-size: 20px; /* or contain, or specific dimensions */
+    background-position: center; /* positions the image */
+    background-repeat: no-repeat; /* prevents the image from repeating */
+    width: 30px;
+    height: 30px;
+    border-radius: 20px;
+    border-style: none;
+}
+
+.btnCart {
+    background-image: url("/Images/shopping-cart_2331970.png");
+    background-size: 20px; /* or contain, or specific dimensions */
+    background-position: center; /* positions the image */
+    background-repeat: no-repeat; /* prevents the image from repeating */
+    width: 30px;
+    height: 30px;
+    border-radius: 20px;
+    border-style: none;
+}
+
+
+.btnWishlist {
+    background-image: url("/Images/heart_2437924.png");
+    background-size: 20px; /* or contain, or specific dimensions */
+    background-position: center; /* positions the image */
+    background-repeat: no-repeat; /* prevents the image from repeating */
+    width: 30px;
+    height: 30px;
+    border-radius: 20px;
+    border-style: none;
+}
+
+.littleBtnDiv {
+    position: absolute;
+    bottom: 20px; /* Adjust this value to control how close to the bottom you want it */
+    left: 10px;
+}

@@ -1,0 +1,54 @@
+﻿body {
+    margin: 0;
+}
+
+fieldset {
+    width: 400px;
+    border-radius: 5px;
+    border: 5px dashed black;
+    border-color: #eac9c7;
+    position: relative;
+    left: 550px;
+    top: 50px;
+}
+
+label {
+    color: #9c5141;
+}
+
+.fieldTitle {
+    color: #9c5141;
+}
+
+.buttonDiv {
+    display: inline-flex;
+    padding: 5px;
+    position: relative;
+    left: 670px;
+    top: 60px;
+}
+
+.gridview-container {
+    position: relative;
+    top: 100px;
+}
+
+.divBtn1, .divBtn2, .divBtn3 {
+    padding: 0 5px 0 5px;
+}
+
+.styledButton {
+    border-radius: 2px;
+    background-color: #D0A0A3;
+    border-style: none;
+    color: white;
+}
+
+.linkeButton {
+    color: black;
+}
+
+.gridStyle {
+    border-color: #d0a0a3;
+    color: #9c5141;
+}

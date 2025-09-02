@@ -1,0 +1,48 @@
+﻿body {
+    margin: 0;
+}
+
+.parentDiv {
+    display: flex;
+    flex-direction: column; /* Stack elements vertically */
+    justify-content: center; /* Horizontal centering */
+    align-items: center; /* Vertical centering */
+    margin: 10px;
+    padding: 10px;
+}
+
+.wishlistImgDiv {
+    width: 200px;
+    height:200px;
+}
+
+h3 {
+    color: #cb3d29;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.heartImg {
+    width: contain;
+    height: 100%;
+}
+
+.remove-btn a {
+    color: white;
+    background-color: #f95d50;
+    padding: 8px 12px; /* Add padding */
+    text-decoration: none; /* Remove underline */
+    border-radius: 5px; /* Rounded corners */
+    font-size: 14px; /* Font size */
+    font-weight: bold; /* Bold text */
+    display: inline-block; /* Make it look like a button */
+}
+
+    .remove-btn a:hover {
+        background-color: #f6a8b6; /* Darker red on hover */
+    }
+
+.gvWishlist{
+    align-content:center;
+    text-align:center;
+}

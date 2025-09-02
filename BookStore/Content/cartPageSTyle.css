@@ -1,0 +1,50 @@
+﻿body {
+    margin: 0;
+}
+
+.cartImageDiv {
+    width: 100px;
+    height: 100px;
+   
+}
+
+h3 {
+    color: #8eb2c2
+}
+
+.cartImg {
+    width: contain;
+    height: 100%;
+    text-align: center;
+}
+
+.ParentDiv {
+    display: flex;
+    flex-direction: column; /* Stack elements vertically */
+    justify-content: center; /* Horizontal centering */
+    align-items: center; /* Vertical centering */
+}
+
+.btnChkOut {
+    display: block;
+    background-color: #739b66;
+    color: white;
+    padding: 10px;
+    text-decoration: none;
+    border: solid 2px #739b66;
+    border-radius: 5px;
+    margin-top: 10px;
+    
+}
+
+.cart-table {
+    border-color: #8eb2c2;
+    color: #201f16;
+    align-content: center;
+}
+.carttableBTN {
+    background-color: #739b66;
+    color: white;
+    border: solid 2px #739b66;
+    border-radius: 5px;
+}

@@ -1,0 +1,31 @@
+﻿body {
+    margin:0;
+}
+
+.parentDiv {
+    display: flex;
+    flex-direction: column; /* Stack elements vertically */
+    justify-content: center; /* Horizontal centering */
+    align-items: center; /* Vertical centering */
+}
+h3 {
+    color: #49917c;
+    margin:10px;
+    font-weight:bold;
+    font-size:30px;
+}
+
+table {
+    border-color: #49917c;
+}
+
+fieldset {
+   
+    border: dashed 2px #49917c;
+}
+
+.fieldsetBig {
+    border: dashed 2px #49917c;
+    width:600px;
+  margin-left:320px;
+}

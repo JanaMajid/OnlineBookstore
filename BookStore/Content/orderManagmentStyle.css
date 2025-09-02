@@ -1,0 +1,35 @@
+﻿body {
+    margin:0;
+}
+
+.parentDiv {
+    display: flex;
+    flex-direction: column; 
+    justify-content: center; 
+    align-items: center; 
+    margin:10px;
+}
+
+.gvOrder {
+    text-align: center;
+    border-color: #49917c;
+}
+
+fieldset {
+    border: dashed 3px #49917c;
+}
+
+.txtBox{
+    border-radius:5px;
+}
+
+.label {
+    color: #1a4f3e;
+}
+
+.btnStatus {
+    background-color: #1a4f3e;
+    color:white;
+    padding:4px;
+    margin:10px;
+}
